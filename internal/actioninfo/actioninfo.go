@@ -17,7 +17,7 @@ func Info(dataset []string, dp DataParser) {
 		err := dp.Parse(v)
 		if err != nil {
 			log.Println(err) // вывод в лог ошибки, возвращённой методом Parse
-			break
+			continue         // был break; исправил после указания ревьюера
 		}
 
 		str, err := dp.ActionInfo()
